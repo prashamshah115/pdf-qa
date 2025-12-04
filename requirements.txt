@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+together
+PyPDF2
+faiss-cpu     # optional; implementation is stubbed in vector_store.py
+
